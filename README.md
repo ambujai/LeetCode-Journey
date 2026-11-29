@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/ambujai/LeetCode-Journey/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/ambujai/LeetCode-Journey/tree/master/0035-search-insert-position) |
 | [0665-non-decreasing-array](https://github.com/ambujai/LeetCode-Journey/tree/master/0665-non-decreasing-array) |
+| [0704-binary-search](https://github.com/ambujai/LeetCode-Journey/tree/master/0704-binary-search) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ambujai/LeetCode-Journey/tree/master/1352-product-of-the-last-k-numbers) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ambujai/LeetCode-Journey/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/ambujai/LeetCode-Journey/tree/master/3105-longest-strictly-increasing-or-strictly-decreasing-subarray) |
@@ -29,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/ambujai/LeetCode-Journey/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/ambujai/LeetCode-Journey/tree/master/0035-search-insert-position) |
+| [0704-binary-search](https://github.com/ambujai/LeetCode-Journey/tree/master/0704-binary-search) |
 ## Divide and Conquer
 |  |
 | ------- |
