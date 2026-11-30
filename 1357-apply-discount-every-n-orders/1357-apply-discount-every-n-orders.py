@@ -6,7 +6,6 @@ class Cashier:
 
         self.count = 0
         self.price_map = {}
-        price_map = 0
 
         for i in range(len(products)):
             self.price_map[products[i]] = prices[i]
