@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ambujai/LeetCode-Journey/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/ambujai/LeetCode-Journey/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/ambujai/LeetCode-Journey/tree/master/0035-search-insert-position) |
+| [0066-plus-one](https://github.com/ambujai/LeetCode-Journey/tree/master/0066-plus-one) |
 | [0665-non-decreasing-array](https://github.com/ambujai/LeetCode-Journey/tree/master/0665-non-decreasing-array) |
 | [0704-binary-search](https://github.com/ambujai/LeetCode-Journey/tree/master/0704-binary-search) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ambujai/LeetCode-Journey/tree/master/1352-product-of-the-last-k-numbers) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0066-plus-one](https://github.com/ambujai/LeetCode-Journey/tree/master/0066-plus-one) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ambujai/LeetCode-Journey/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/ambujai/LeetCode-Journey/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ambujai/LeetCode-Journey/tree/master/3411-maximum-subarray-with-equal-products) |
