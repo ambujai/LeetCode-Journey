@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/ambujai/LeetCode-Journey/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/ambujai/LeetCode-Journey/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/ambujai/LeetCode-Journey/tree/master/0066-plus-one) |
+| [0136-single-number](https://github.com/ambujai/LeetCode-Journey/tree/master/0136-single-number) |
 | [0665-non-decreasing-array](https://github.com/ambujai/LeetCode-Journey/tree/master/0665-non-decreasing-array) |
 | [0704-binary-search](https://github.com/ambujai/LeetCode-Journey/tree/master/0704-binary-search) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ambujai/LeetCode-Journey/tree/master/1352-product-of-the-last-k-numbers) |
@@ -114,4 +115,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/ambujai/LeetCode-Journey/tree/master/3561-resulting-string-after-adjacent-removals) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/ambujai/LeetCode-Journey/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
