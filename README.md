@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ambujai/LeetCode-Journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/ambujai/LeetCode-Journey/tree/master/0014-longest-common-prefix) |
+| [1844-replace-all-digits-with-characters](https://github.com/ambujai/LeetCode-Journey/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ambujai/LeetCode-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ambujai/LeetCode-Journey/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ambujai/LeetCode-Journey/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
