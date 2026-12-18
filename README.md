@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/ambujai/LeetCode-Journey/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/ambujai/LeetCode-Journey/tree/master/0066-plus-one) |
 | [0168-excel-sheet-column-title](https://github.com/ambujai/LeetCode-Journey/tree/master/0168-excel-sheet-column-title) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ambujai/LeetCode-Journey/tree/master/1352-product-of-the-last-k-numbers) |
