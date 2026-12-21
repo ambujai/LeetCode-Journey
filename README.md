@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/ambujai/LeetCode-Journey/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/ambujai/LeetCode-Journey/tree/master/0066-plus-one) |
 | [0168-excel-sheet-column-title](https://github.com/ambujai/LeetCode-Journey/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/ambujai/LeetCode-Journey/tree/master/0171-excel-sheet-column-number) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ambujai/LeetCode-Journey/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/ambujai/LeetCode-Journey/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ambujai/LeetCode-Journey/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/ambujai/LeetCode-Journey/tree/master/0058-length-of-last-word) |
 | [0125-valid-palindrome](https://github.com/ambujai/LeetCode-Journey/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/ambujai/LeetCode-Journey/tree/master/0168-excel-sheet-column-title) |
+| [0171-excel-sheet-column-number](https://github.com/ambujai/LeetCode-Journey/tree/master/0171-excel-sheet-column-number) |
 | [1844-replace-all-digits-with-characters](https://github.com/ambujai/LeetCode-Journey/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ambujai/LeetCode-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ambujai/LeetCode-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
