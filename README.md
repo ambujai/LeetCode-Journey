@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/ambujai/LeetCode-Journey/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/ambujai/LeetCode-Journey/tree/master/0171-excel-sheet-column-number) |
 | [0319-bulb-switcher](https://github.com/ambujai/LeetCode-Journey/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/ambujai/LeetCode-Journey/tree/master/0672-bulb-switcher-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ambujai/LeetCode-Journey/tree/master/1352-product-of-the-last-k-numbers) |
 | [3360-stone-removal-game](https://github.com/ambujai/LeetCode-Journey/tree/master/3360-stone-removal-game) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ambujai/LeetCode-Journey/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0136-single-number](https://github.com/ambujai/LeetCode-Journey/tree/master/0136-single-number) |
+| [0672-bulb-switcher-ii](https://github.com/ambujai/LeetCode-Journey/tree/master/0672-bulb-switcher-ii) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -178,4 +180,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/ambujai/LeetCode-Journey/tree/master/0319-bulb-switcher) |
+## Depth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/ambujai/LeetCode-Journey/tree/master/0672-bulb-switcher-ii) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0672-bulb-switcher-ii](https://github.com/ambujai/LeetCode-Journey/tree/master/0672-bulb-switcher-ii) |
 <!---LeetCode Topics End-->
