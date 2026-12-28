@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/ambujai/LeetCode-Journey/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ambujai/LeetCode-Journey/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0242-valid-anagram](https://github.com/ambujai/LeetCode-Journey/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/ambujai/LeetCode-Journey/tree/master/0290-word-pattern) |
 | [1357-apply-discount-every-n-orders](https://github.com/ambujai/LeetCode-Journey/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/ambujai/LeetCode-Journey/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ambujai/LeetCode-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0168-excel-sheet-column-title](https://github.com/ambujai/LeetCode-Journey/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/ambujai/LeetCode-Journey/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/ambujai/LeetCode-Journey/tree/master/0242-valid-anagram) |
+| [0290-word-pattern](https://github.com/ambujai/LeetCode-Journey/tree/master/0290-word-pattern) |
 | [1844-replace-all-digits-with-characters](https://github.com/ambujai/LeetCode-Journey/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ambujai/LeetCode-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ambujai/LeetCode-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
