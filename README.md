@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/ambujai/LeetCode-Journey/tree/master/0027-remove-element) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ambujai/LeetCode-Journey/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0125-valid-palindrome](https://github.com/ambujai/LeetCode-Journey/tree/master/0125-valid-palindrome) |
+| [0344-reverse-string](https://github.com/ambujai/LeetCode-Journey/tree/master/0344-reverse-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ambujai/LeetCode-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ambujai/LeetCode-Journey/tree/master/3884-first-matching-character-from-both-ends) |
 ## Greedy
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0171-excel-sheet-column-number](https://github.com/ambujai/LeetCode-Journey/tree/master/0171-excel-sheet-column-number) |
 | [0242-valid-anagram](https://github.com/ambujai/LeetCode-Journey/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/ambujai/LeetCode-Journey/tree/master/0290-word-pattern) |
+| [0344-reverse-string](https://github.com/ambujai/LeetCode-Journey/tree/master/0344-reverse-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/ambujai/LeetCode-Journey/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ambujai/LeetCode-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ambujai/LeetCode-Journey/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
