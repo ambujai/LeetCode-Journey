@@ -19,3 +19,7 @@ class Solution:
             return d_list[k-1]
         else:
             return ""
+
+        # unique = [x for x, count in Counter(arr).items() if count == 1]
+
+        # return unique[k - 1] if k <= len(unique) else ""
