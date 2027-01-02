@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/ambujai/LeetCode-Journey/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/ambujai/LeetCode-Journey/tree/master/0290-word-pattern) |
 | [1357-apply-discount-every-n-orders](https://github.com/ambujai/LeetCode-Journey/tree/master/1357-apply-discount-every-n-orders) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ambujai/LeetCode-Journey/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ambujai/LeetCode-Journey/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/ambujai/LeetCode-Journey/tree/master/2295-replace-elements-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ambujai/LeetCode-Journey/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/ambujai/LeetCode-Journey/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/ambujai/LeetCode-Journey/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/ambujai/LeetCode-Journey/tree/master/0344-reverse-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/ambujai/LeetCode-Journey/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/ambujai/LeetCode-Journey/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ambujai/LeetCode-Journey/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ambujai/LeetCode-Journey/tree/master/2053-kth-distinct-string-in-an-array) |
